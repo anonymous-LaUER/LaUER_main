@@ -9,6 +9,8 @@
 
 **Semantic anchors → Concept anchors → Token anchors**
 
+[ECG image dataset](https://huggingface.co/datasets/anonymous-LaUER/LaUER-downstream-images) · [Supervision annotations](https://huggingface.co/datasets/anonymous-LaUER/LaUER-supervision-v4)
+
 [Overview](#overview) · [Installation](#installation) · [Data](#data) · [Training](#training) · [Downstream tasks](#downstream-tasks) · [Code map](#code-map)
 
 </div>
@@ -101,6 +103,13 @@ Use the [`ncbi/MedCPT-Article-Encoder`](https://huggingface.co/ncbi/MedCPT-Artic
 The supplied ViT checkpoint paths are empty, so the signal and image encoders initialize from scratch. Set their `checkpoint_path` values only when intentionally using compatible encoder weights. Trained LaUER weights and external model weights are not bundled.
 
 ## Data
+
+The LaUER data releases are available on Hugging Face.
+
+| Release | Contents |
+| :--- | :--- |
+| [Downstream ECG images](https://huggingface.co/datasets/anonymous-LaUER/LaUER-downstream-images) | PTB-XL, CPSC2018, and CSN image shards, record-pairing indexes, and checksums. |
+| [Clinical supervision v4](https://huggingface.co/datasets/anonymous-LaUER/LaUER-supervision-v4) | Training, validation, and test CSVs with 169 report-derived concept labels. |
 
 ### Pretraining
 
